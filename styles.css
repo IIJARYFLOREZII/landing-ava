@@ -1,0 +1,382 @@
+body {
+    font-family: "Poppins", Sans-serif;
+    padding-top: 70px;
+    background-color: white;
+}
+
+#que-es {
+    background-image: url('https://prod.camarabaq.org.co/premios-ava/wp-content/uploads/2023/09/fondo-1.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 50px; 
+    min-height: 500px;
+    padding: 120px 0 80px; 
+}
+
+#que-es h1, h2 {
+    z-index: 2;
+    margin: 0 auto;
+    padding: 0;
+    line-height: 1;
+    
+}
+
+#que-es h1{
+    padding-top: 40px;
+}
+
+#que-es .container{
+    padding-top: 200px;
+}
+
+
+.navbar-light .navbar-nav .nav-link {
+    color: #1d52a4; /* Color predeterminado */
+    font-weight: 500;
+    transition: color 0.3s ease, text-decoration 0.3s ease; /* Transición suave */
+}
+
+.navbar-light .navbar-nav .nav-link.active {
+    color: #0097d5;
+    border-bottom: 3px solid #0097d5;
+    text-decoration: none !important;
+    padding-bottom: 5px;
+}
+
+/* Estilo para el estado HOVER (al pasar el cursor) */
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #0097d5; 
+    border-bottom: 3px solid  #1d52a4; 
+    padding-bottom: 5px;
+}
+
+
+#que-es .btn {
+    background-color: white;
+    color: #0096E6;
+    font-weight: 500;
+    border-radius: 50px;
+    padding: 10px 25px;
+}
+
+#que-es .btn:hover {
+    background-color: #e6f2ff;
+}
+
+.color-primario {
+color: #1c3e79;
+}
+
+/*botón personalizado para la sección #que-es */
+.btn-custom-ava {
+    background-color: white; /* Fondo blanco */
+    color: #1c3e79; /* Letras azules  */
+    font-weight: 500;
+    border-radius: 50px; /* Borde redondo */
+    padding: 10px 25px; /* Padding manual para asegurar el tamaño */
+    transition: all 0.3s ease; /* Transición suave para el hover */
+}
+
+.btn-custom-ava:hover {
+    background-color: #e6f2ff; /* Un azul muy claro al pasar el ratón */
+    color: #007bbd; /* Azul ligeramente más oscuro en hover */
+    border-color: #007bbd;
+}
+
+/* conceptos AVA */
+.concepto-ava {
+    padding: 15px 15px 15px 80px; 
+    min-height: 80px; 
+    background-repeat: no-repeat;
+    background-size: contain; 
+    /* Centramos verticalmente y anclamos a la izquierda */
+    background-position: left center;
+}
+
+
+.fondo-alma {
+    background-image: url('https://prod.camarabaq.org.co/premios-ava/wp-content/uploads/2023/09/a.svg');
+}
+
+
+.fondo-valor {
+    background-image: url('https://prod.camarabaq.org.co/premios-ava/wp-content/uploads/2023/09/v.svg');
+}
+
+.fondo-ambiente {
+    background-image: url('https://prod.camarabaq.org.co/premios-ava/wp-content/uploads/2023/09/a.svg');
+}
+
+
+.concepto-ava p {
+    margin: 0;
+}
+
+.ava-descripcion-final {
+    background-color: #0097d5; /* Fondo azul sólido */
+    color: white; /* Texto blanco para contraste */
+    padding: 30px 40px; 
+    font-size: 1.15rem;
+    line-height: 1.5;
+    text-align: center; /* Centra el texto */
+    position: relative; /* Clave para el divisor de forma */
+    z-index: 5; /* Asegura que esté por encima de la sección siguiente */
+}
+
+#galardon .btn {
+    background-color:#1d52a4;
+    color: #ffffff;
+    border-radius: 50px;
+    padding: 7px 25px;
+    font-size: 16px;
+}
+
+/*BENEFICIOS*/
+
+
+/* Estilo para las tarjetas grandes de la sección Beneficios */
+.card-beneficio{
+    background-color: #0055A0; /* Fondo Azul */
+    color: white; 
+    box-shadow: none !important; 
+    border: none !important; /* Sin borde */
+
+}
+
+/* Asegura que el body de la tarjeta use el fondo azul */
+.card-beneficio .card-body {
+    background-color: transparent !important; 
+    color: white;
+}
+
+/* Estilos de Acordeón */
+.card-beneficio .accordion-item {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.card-beneficio .accordion-button {
+    background-color: transparent !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important; /* Borde gris suave */
+    color: white !important;
+    box-shadow: none !important;
+}
+
+.card-beneficio .accordion-button:not(.collapsed) {
+    background-color: transparent !important;
+    color: white !important;
+}
+
+.card-beneficio .accordion-body {
+    background-color: transparent !important; 
+    color: white; 
+    border-top: none;
+    padding-bottom: 1rem; 
+}
+
+/* Estilos de Texto y Lista */
+.card-beneficio h5 {
+    color: white;
+    font-size: 2rem;
+    line-height: 1; 
+    font-weight: bold;
+}
+
+.card-beneficio ul {
+    list-style: none; /* Sin viñetas */
+    padding-left: 0;  
+}
+
+.card-beneficio li {
+    color: white;
+    line-height: 1.4; 
+    margin-bottom: 5px; 
+}
+
+/* Estilo para la imagen del colibrí flotante */
+.colibri-flotante {
+    position: absolute;
+    left: 1%;
+    top: 120px;
+    z-index: 3;
+}
+
+/* Fondo de beneficios */
+#beneficios {
+    background-image: url('https://prod.camarabaq.org.co/premios-ava/wp-content/uploads/2023/09/fondo-curva-abajo2.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center calc(100% - -200px); 
+    padding: 120px 0 80px;
+    position: relative;
+}
+
+
+#beneficios .container {
+    margin-top: 230px; 
+}
+
+
+/*SECCION PREMIOS*/
+
+#premios {
+    background-image: url('https://camarabaq-web.s3.amazonaws.com/premios-ava/wp-content/uploads/2024/05/05175116/bkg-hoja1.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 50px !important; 
+    position: relative;
+    padding: 60px 0 40px;
+    background-color: #0097D5;
+    overflow: hidden;
+    color: white;
+}
+
+/* OVERLAY AJUSTADO EXACTAMENTE AL FONDO */
+#premios::before {
+    content: "";
+    position: absolute;
+    top: 50px; 
+    left:0;
+    right: 0;
+    bottom: 0; 
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 0;
+}
+
+/* para que el contenido quede encima */
+#premios > * {
+    position: relative;
+    z-index: 6;
+}
+
+
+#premios p{
+    font-size: 25px;
+    line-height: 1.1; 
+}
+
+#premios .btn {
+    background-color:#1d52a4;
+    color: #ffffff;
+    border-radius: 50px;
+    padding: -2px 25px;
+    font-size: 16px;
+    line-height: 1;
+}
+
+/*BOTON*/
+.btn-cuadrado {
+    border-radius: 20px !important; 
+    padding: 10px 25px; 
+    margin-left: -10px
+}
+
+.btn-cuadrado:hover {
+    background-color: #0097D5 !important; /* azul clarito */
+    border-color: #0097D5 !important; /* borde se aclara */
+}
+
+.video-redondo iframe {
+    border-radius: 20px; 
+    overflow: hidden;
+}
+
+/*ALIADOS*/
+
+/*Carrusel*/
+
+.owl-nav {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.owl-nav button {
+    background-color: rgba(206, 206, 206, 0.103) !important;
+    color: rgb(185, 183, 183) !important;
+    border-radius: 50% !important;
+    width: 45px !important;
+    height: 45px !important;
+    font-size: 24px !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.owl-dots .owl-dot span {
+    background: #ccc !important;
+}
+
+.owl-dots .owl-dot.active span {
+    background: #1c3e79 !important;
+}
+
+/* Contenedor logos */
+.logo-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px; 
+    padding: 10px;
+}
+
+.logo-item img {
+    max-height: 100%;
+    max-width: 100%;
+    height: 500px;
+    object-fit: contain; 
+}
+
+/* Nuestras empresas*/
+
+.btn-ava-small {
+        background-color: #f1f2f3; 
+        color: #000000;
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .btn-ava-large {
+        background-color: #f1f2f3; 
+        color: #000000;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    /* Efecto hover */
+.btn-ava-small:hover,
+.btn-ava-large:hover {
+    background-color: #1d52a4; 
+    color: #fff; 
+}
+
+    /* Estado seleccionado / activo */
+.btn-ava-small.active,
+.btn-ava-large.active {
+    background-color: #1d52a4; 
+    color: #fff; 
+}
+
+/*iconos botones*/
+
+.icon-white {
+  fill: #fff; /* blanco */
+}
+
+
+
+.sub2{
+    font-size: 13px;
+}
+
+.sub3{
+    font-size: 12px;
+    color: rgb(129, 129, 129);
+}
+
+
+
+
