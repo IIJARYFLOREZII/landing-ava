@@ -1,0 +1,608 @@
+/* ======== MOBILE ======== */
+
+@media(max-width: 992px){
+
+    body, html{
+    margin:0 !important;
+    padding:0 !important;
+    overflow-x:hidden !important;
+    }
+
+    .container{
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    }
+
+    #beneficios,#premios,#que-es,#contacto{
+    background-position:center !important;
+    background-size:100% !important;
+    width:100% !important;
+}
+
+    img{
+    width:100% !important;
+    height:auto;
+    }
+
+    /*---------------NAVBAR---------------*/
+
+    .navbar-brand img {
+    max-height: 321px; /* para que no se corte en móvil */
+    color: white;
+}
+
+
+.navbar-toggler-icon {
+    /* 1. Definir el tamaño del botón (contenedor) */
+    width: 4.5em; 
+    height: 3.5em;
+    border-radius: 10px;
+    background-color: #1c3e79; 
+    background-size: 100% 100%;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23fff' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+
+}
+
+.navbar-toggler{
+    box-shadow: none !important;
+    border-bottom: none !important;
+    border: none !important;
+}
+
+.navbar {
+    box-shadow: none !important;
+    border-bottom: none !important;
+}
+
+.navbar-nav .nav-link {
+        background-color: #0e3575;   /* fondo normal del menú */
+        padding: 20px 15px;
+        display: block;
+        width: 100%;
+        text-align: center;
+        border: none !important;      /* quita cualquier borde */
+        outline: none !important;     /* quita bordes al hacer clic */
+        box-shadow: none !important;  /* quita sombras que parezcan bordes */
+    }
+
+    .navbar-collapse {
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+.nav-link{
+    color: white !important; 
+    margin-top: 0px;
+    font-size: 30px !important;
+}
+
+.nav-link.active {
+    color: #ffffff !important;
+    background-color: #0097d5;
+    border-bottom: 0px ;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #0097d5; 
+    border-bottom: 3px solid  #1d52a4; 
+    padding-bottom: 5px;
+}
+
+
+
+/*---------------SECCION QUE ES---------------*/
+
+#que-es  {
+        background-position: center 900px !important;
+        padding-top: 0 !important;
+
+}
+
+    .align-items-start{
+    margin-top: 0 !important;
+
+    }
+
+    #que-es .container{
+        margin-top: -700px;
+    }
+    /* tamaño del header principal */
+    #que-es h1{
+        font-size: 58px !important;
+        line-height: 1.2;
+        font-weight: 200 ;
+        margin-top: 300px !important;
+    }
+
+    #que-es .col-md-6:first-child { 
+    margin-top: 500px; 
+}
+
+    #que-es h2{
+        font-size: 65px;
+        text-align:center; 
+        margin: -40px;
+        margin-top: 100px !important;
+    }
+
+
+
+    #que-es .btn-custom-ava{
+        height: 110px;
+        width: 700px;
+        font-size: 2.5em;
+        font-weight: 550;
+        justify-content: center;
+        align-items: center;
+        padding:25px 25px;
+    }
+
+/*anchar descripcion que es */
+    .ava-descripcion-final{
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        font-size: 16px;
+        
+    }
+
+    .ava-descripcion-final p{
+
+    margin-left: 0 !important; 
+    padding-left: 30px; 
+    padding-right: 30px;
+    font-size: 40px !important;
+    min-height: 700px;
+    margin-top: 150px !important;
+    }
+
+    .concepto-ava {
+
+    min-height: 150px; /* Centrar el texto para que se vea sobre el ícono */
+    text-align:left;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    font-size: 32px;
+    padding: 20px; /* Asegura un padding base */
+}
+
+
+.fondo-alma, .fondo-valor,.fondo-ambiente {
+    background-size: 90vw auto; 
+    background-position: 50px center;
+    background-repeat: no-repeat; /* Ajustar el relleno del texto para que no se superponga al nuevo tamaño del ícono */
+    padding-left:  0 !important; 
+}
+
+
+    /* ocultar colibrí */
+    .colibri-flotante,.colibri-flotante2{
+        display:none !important;
+    }
+
+    #que-es .col-12{
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding-top:100px;
+}
+
+#que-es p{
+    margin-left: 260px;
+}
+
+/*---------------CATEGORIAS--------------- */
+
+    #categorias{
+    margin-left: 0 !important; 
+    padding-left: 10px; 
+    padding-right: 10px;
+    }
+
+    #categorias .col-md-4{
+        margin-bottom: 20px; /* separa tarjetas */
+    }
+
+    #categorias .col-12{
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    #categorias h2{
+    font-size:50px; 
+    }
+
+    #categorias h5{
+    font-size:50px;
+    margin-top: 40px; 
+    }
+
+    #categorias p{
+        margin-top: 60px;
+        font-size:35px;
+        line-height:1.4;
+        text-align: center;
+    }
+
+#categoria .card-text, .card-title{
+    font-size: 50px;
+    text-align: center;
+}
+
+#categorias .card-body {
+    /* 1. Definir el grosor (Ancho) */
+    border-width: 2px !important; 
+    border-color: #5d666d4f !important; 
+    border-style: solid !important;
+    border-radius: 40px;
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 100px !important;    /* Más espacio arriba */
+    padding-bottom: 100px !important; /* Más espacio abajo */
+
+
+}
+
+    #categorias img{
+        width: 35% !important;
+        height: auto !important;
+    }
+
+/* --------------- GALARDON---------------*/
+
+
+.accordion-item {
+    font-size: 30px !important;
+
+
+}
+
+.accordion-button{
+    font-size: 47px !important;
+    margin-top: 80px;
+
+}
+
+
+#galardon  .col-12{
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+#galardon img {
+
+    width: 90% !important; 
+    margin-left: 5% !important; 
+    height: auto !important; 
+    max-width: none !important; 
+    max-height: none !important;
+    display: block !important;
+}
+#galardon .btn-custom-galardon{
+
+    font-size: 40px;
+    display: block !important;
+    width: fit-content !important; 
+    margin-left: auto !important;
+    margin-right: auto !important; 
+    border-radius: 60px;
+    margin-top: 70px !important;
+    padding: 15px 55px;
+
+}
+
+/*---------------BENEFICIOS---------------*/
+
+#beneficios {
+    min-height: 1500px !important; 
+    background-position: 90% bottom !important;
+    background-size: cover !important;
+    width:100% !important;
+    padding-left: 30px; 
+    padding-right: 30px;
+    margin-top: 90px;
+}
+
+#beneficios  .col-12{
+    flex: 0 0 100%;
+    max-width: 100%;
+
+}
+
+#beneficios .container {
+
+    margin-top: 100px !important; 
+
+}
+
+
+#beneficios h2 {
+    /* Empujar el título y las tarjetas 100px hacia abajo */
+    margin-top: 40px !important; 
+    font-size: 60px !important;
+}
+
+#beneficios h5{
+    font-size: 45px;
+}
+
+#beneficios .card{
+    border-radius: 40px;
+
+}
+
+#beneficios .col-md-6{
+    margin-bottom: 20px; /* separa tarjetas */
+}
+
+#beneficios .accordion-button {
+    font-size: 35px !important;
+}
+
+/*---------------PREMIOS---------------*/ 
+
+#premios{
+    background-repeat: repeat-y;
+}
+#premios::before {
+
+    position: absolute;
+    top: -100px !important; 
+
+}
+
+#premios .col-12{
+    flex: 0 0 100%;
+    max-width: 100%;
+
+}
+
+#premios h2{
+    font-size: 80px !important;
+    font-weight: 320px !important;
+}
+
+#premios p{
+    font-size: 50px !important;
+}
+
+#premios .text-md-start {
+padding-left: 120px;
+
+}
+
+#premios .btn{
+    font-size: 60px  !important; 
+    display: block !important;
+    width: fit-content !important; 
+    margin-left: auto !important;
+    margin-right: 100px!important; 
+    border-radius: 50px !important;
+    margin-top: 70px !important;
+    padding: 15px 55px;
+}
+
+/*---------------ALIADOS---------------*/
+
+#aliados {
+        padding-top: 30px !important; 
+        padding-bottom: 30px !important;
+    }
+    
+    #aliados .container {
+        padding-top: 30px !important;
+        padding-bottom: 30px !important;
+    }
+    
+
+    #aliados h2 {
+        font-size: 40px !important; 
+    }
+
+/*--------------- NUESTRAS EMPRESAS---------------*/
+
+    #empresas_ava .col-12{
+    flex: 0 0 100%;
+    max-width: 100%;
+    }
+
+    #empresas_ava .card-img-left{
+        margin-top: 40px;
+        object-fit: cover; /* Reduce el ancho */
+        width: 600px !important; 
+        height: 400px !important; 
+    }
+
+    .card.d-flex {
+        flex-direction: column !important; 
+        align-items: center !important; 
+    }
+
+    #empresas_ava .card-body{
+        align-items: center !important; 
+    }
+
+    #empresas_ava .card-title , strong{
+        margin-top: 80px;
+        font-size: 30px !important; 
+        align-items: center !important; 
+    }
+
+    #empresas_ava .card-body {
+    text-align: center; 
+    border-bottom: 60px;
+    }
+
+    p , a  {
+        font-size: 35px !important; 
+    }
+
+    #empresas_ava .card{
+    margin: 60px;
+    }
+
+    #empresas_ava  .col-md-6{
+    margin-bottom: 20px; /* separa tarjetas */
+}
+
+/*---------------CONTACTO---------------*/
+
+#contacto{
+    margin-top: 200px;
+}
+
+#contacto h2{
+    font-size: 40px !important; 
+}
+
+#contacto .btn , .form-control {
+    font-size: 30px !important; 
+    width: 900px;
+    height: 80px;
+    border-radius: 60px;
+}
+
+/*---------------BENEFICIO EMPRESAS---------------*/
+
+#benf_empresas{
+    margin-top: 10px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+#benf_empresas .col-12{
+    flex: 0 0 100%;
+    max-width: 100%;
+    }
+
+#benf_empresas .container {
+text-align: left !important;
+}
+
+#benf_empresas  .card-img-top{
+    margin-top: 40px;
+    object-fit: cover;
+    width: 800px !important; 
+    height: 600px !important; 
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 40px;
+    }
+
+    #benf_empresas .col-md-4{
+    margin-bottom: 45px; /* separa tarjetas */
+}
+
+    #benf_empresas .card-body  {
+        text-align: left !important;
+        
+    }
+
+    #benf_empresas .card{
+        margin-top: 50px;
+    }
+
+    #benf_empresas p{
+        font-size: 35px !important;
+    }
+
+    #benf_empresas h5 {
+        text-align: left !important;
+        font-size: 40px !important;
+        margin-top: 50px;
+    }
+
+    #benf_empresas h2{
+        text-align: center;
+    }
+
+    #benf_empresas .btnbenf_empresas{
+    font-size: 40px !important; 
+    width:250px;
+    height: 95px;
+    border-radius: 60px;
+   /* PARA ALINEAR A LA IZQUIERDA: */
+    display: block !important; 
+    margin-left: 0 !important; /* margen izquierdo */
+    margin-right: auto !important; /* botón al borde izquierdo */
+    padding-left: 20px;
+    }
+
+    /*---------------MEMORIAS---------------*/
+
+    .titulo-memorias {
+        font-size: 28px !important;
+        width: 100% !important;
+        padding: 0 20px;
+    }
+
+    .owl-carousel .item img .img-fluid{
+        height: 500px !important;
+        object-fit: cover;
+    }
+
+    .slider {
+        padding: 20px 0;
+    }
+
+    /*---------------FOOTER---------------*/
+
+    footer {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+}
+
+
+    footer .col-12.col-md-6 {
+        padding-left: 70px !important;
+        padding-right: 70px !important;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    footer h6{
+        font-size: 40px !important;
+        text-align:left;
+        margin-top: 20px;
+    }
+
+    footer h5 , strong{
+        font-size: 40px !important;
+        text-align:left !important;
+        margin-top: 20px;
+    }
+
+    /* Íconos y texto del contacto */
+    footer p {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    /* Botones */
+    footer .btn {
+        margin-top: 10px;
+        width: 100%;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+footer .btn-icon {
+    width: 30px !important;
+    height: 30px !important;
+}
+
+footer .btn-outline-primary{
+    margin-top: 30px !important;
+    width: 500px;
+}
+
+/* Columna de botones separada */
+    footer .d-grid {
+        gap: 30px;
+    }
+}

@@ -29,6 +29,12 @@ body {
     padding-top: 200px;
 }
 
+.colibri-flotante2 {
+    position: absolute;
+    right: 2%;
+    top: -10px;
+    z-index: 3;
+}
 
 .navbar-light .navbar-nav .nav-link {
     color: #1d52a4; /* Color predeterminado */
@@ -49,6 +55,12 @@ body {
     border-bottom: 3px solid  #1d52a4; 
     padding-bottom: 5px;
 }
+
+
+.navbar-brand img {
+    max-height: 80px; /* para que no se corte en móvil */
+}
+
 
 
 #que-es .btn {
@@ -72,7 +84,7 @@ color: #1c3e79;
     background-color: white; /* Fondo blanco */
     color: #1c3e79; /* Letras azules  */
     font-weight: 500;
-    border-radius: 50px; /* Borde redondo */
+    border-radius: 10px; /* Borde redondo */
     padding: 10px 25px; /* Padding manual para asegurar el tamaño */
     transition: all 0.3s ease; /* Transición suave para el hover */
 }
@@ -149,10 +161,35 @@ color: #1c3e79;
     color: white;
 }
 
+#categorias .card-body {
+    /* 1. Definir el grosor (Ancho) */
+    border-width: 1px !important; 
+    border-color: #5d666d4f !important; 
+    border-style: solid !important;
+    border-radius: 40px;
+
+
+}
+
+
 /* Estilos de Acordeón */
 .card-beneficio .accordion-item {
     background-color: transparent !important;
     border: none !important;
+    
+}
+
+.card-beneficio .accordion-button,
+.card-beneficio .accordion-button.collapsed {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: initial !important;
+}
+
+
+
+#galardon .accordion-body {
+    white-space: normal !important;
 }
 
 .card-beneficio .accordion-button {
@@ -197,7 +234,7 @@ color: #1c3e79;
 .colibri-flotante {
     position: absolute;
     left: 1%;
-    top: 120px;
+    top: 200px;
     z-index: 3;
 }
 
@@ -213,7 +250,7 @@ color: #1c3e79;
 
 
 #beneficios .container {
-    margin-top: 230px; 
+    margin-top: 450px; 
 }
 
 
@@ -223,7 +260,7 @@ color: #1c3e79;
     background-image: url('https://camarabaq-web.s3.amazonaws.com/premios-ava/wp-content/uploads/2024/05/05175116/bkg-hoja1.jpg');
     background-size: cover;
     background-repeat: no-repeat;
-    background-position: center 50px !important; 
+    background-position: center 50px; 
     position: relative;
     padding: 60px 0 40px;
     background-color: #0097D5;
@@ -235,7 +272,7 @@ color: #1c3e79;
 #premios::before {
     content: "";
     position: absolute;
-    top: 50px; 
+    top: 50px ; 
     left:0;
     right: 0;
     bottom: 0; 
@@ -249,6 +286,15 @@ color: #1c3e79;
     z-index: 6;
 }
 
+.titulo-premios {
+
+    border-bottom: 2px solid white;
+    padding-bottom: 50px; 
+    width: 95%;
+    display: block;
+    margin-left: 2px;
+
+}
 
 #premios p{
     font-size: 25px;
@@ -271,10 +317,11 @@ color: #1c3e79;
     margin-left: -10px
 }
 
-.btn-cuadrado:hover {
+.btn-cuadrado:hover .btnbenf_empresas:hover {
     background-color: #0097D5 !important; /* azul clarito */
     border-color: #0097D5 !important; /* borde se aclara */
 }
+
 
 .video-redondo iframe {
     border-radius: 20px; 
@@ -378,5 +425,166 @@ color: #1c3e79;
 }
 
 
+/*SECCION CONTACTO*/
+#contacto{
+    background-image: url('https://camarabaq-web.s3.amazonaws.com/premios-ava/wp-content/uploads/2024/05/05175115/bkg-hoja2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 50px !important; 
+    position: relative;
+    padding: 60px 0 40px;
+    background-color: #ffffff;
+    overflow: hidden;
+    color: white;
+    font-weight: 500px;
+}
 
+/* Campo de correo */
+    .custom-input {
+        width: 120%;
+        padding: 5px 15px;
+        font-size: 16px;
+        border-radius: 20px;
+        font-weight: 500px;
 
+    }
+
+    /* Botón  */
+    .custom-btn {
+        width: 120%;
+        padding: 5px;
+        font-size: 15px;
+        font-weight: 600px;
+        background-color: #0097D5;
+        color: #fff;
+        border-radius: 20px;
+        transition: background-color 0.3s;
+    }
+
+    .custom-btn:hover {
+        background-color: #88c9e6d0; 
+    }
+
+    /*Seccion Beneficio empresas*/
+
+    .card-title{
+        font-size: 20px;
+        text-align: left;
+    }
+
+    .card-text{
+        font-size: 14px;
+        text-align: left;
+}
+
+#empresas_ava .card-img-left{
+
+    border-radius: 20px !important;
+
+    }
+
+#benf-empresas{
+    background-color:#1d52a4;
+    color: #ffffff;
+    border-radius: 50px;
+    padding: -2px 25px;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.btnbenf_empresas{
+background-color:#1d52a4;
+border-radius: 25px 25px 25px 25px;
+padding: 10px;
+font-size: 15px;
+width: 110px;
+border: none;
+
+}
+.btnbenf_empresas:hover {
+    background-color: #0097D5 !important; 
+    border-color: #0097D5;
+}
+
+/*Memorias- Carrusel*/
+
+#Memorias .owl-carousel .item {
+    position: relative;
+    overflow: hidden;
+}
+
+#Memorias .owl-carousel .item img {
+    width: 100%;
+    height: 300px; 
+    object-fit: cover;
+    border-radius: 0;
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    #Memorias .owl-carousel .item img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 576px) {
+    #Memorias .owl-carousel .item img {
+        height: 200px;
+    }
+}
+
+/*FOOTER*/
+
+footer p {
+    font-size: 15px;
+    color: #303235;
+}
+
+footer i {
+    color: #0097D5;
+}
+
+/* Botones */
+footer .btn-primary {
+    background-color: #1D52A4;
+    border: none;
+    border-radius: 40px;
+    width: 400px;
+    padding: 8px 20px;
+    display: block;
+    margin: 0 auto; 
+    font-size: 15px;
+}
+
+footer .btn-primary:hover {
+    background-color: #0097D5;
+}
+
+footer .btn-outline-primary {
+    background-color: #1D52A4;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    width: 220px;
+    padding: 8px 10px; 
+    display: block;
+    margin: 0 auto;
+    font-size: 15px;
+}
+
+footer .btn-outline-primary:hover {
+    background-color: #0097D5;
+    color: white;
+}
+
+/* Iconos dentro de botones */
+footer .btn-icon path {
+    fill: white; 
+    transition: fill 0.3s ease;
+}
+
+footer .btn-primary:hover .btn-icon path,
+footer .btn-outline-primary:hover .btn-icon path {
+    fill: rgb(255, 255, 255); 
+}

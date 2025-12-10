@@ -33,4 +33,15 @@ $(document).ready(function(){
         }
     });
 
+    // Navbar: cambiar color del link activo
+$('.nav-link').click(function(){
+    $('.nav-link').removeClass('active');  // quitar active de todos
+    $(this).addClass('active');            // agregar al clickeado
+});
+
+// Cerrar menú al hacer clic en un link
+$('.navbar-nav .nav-link').on('click', function () {
+    $('.navbar-collapse').collapse('hide');
+});
+
 });
